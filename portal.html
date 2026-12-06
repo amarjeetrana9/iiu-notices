@@ -37,33 +37,37 @@
 
   <!-- Top IIU Navigation Bar -->
   <header class="bg-[#780016] text-white h-[52px] px-4 flex items-center justify-between shadow-md z-50 relative">
-    <div class="flex items-center gap-3">
+    <div class="flex items-center gap-3 min-w-0">
       <a href="index.html" 
-         class="bg-rose-900/70 hover:bg-rose-900 border border-rose-400/30 px-3 py-1.5 rounded-lg text-xs font-semibold inline-flex items-center gap-1.5 transition-colors">
+         class="bg-rose-900/70 hover:bg-rose-900 border border-rose-400/30 px-3 py-1.5 rounded-lg text-xs font-semibold inline-flex items-center gap-1.5 transition-colors shrink-0">
         <i class="fa-solid fa-arrow-left"></i>
         <span>Notice Board</span>
       </a>
-      <div class="hidden sm:block h-4 w-px bg-rose-400/30"></div>
+      <div class="hidden sm:block h-4 w-px bg-rose-400/30 shrink-0"></div>
       <span id="portalTitle" class="text-sm font-bold tracking-wide truncate">IIU UMS Portal</span>
     </div>
 
-    <!-- Quick Switcher Between All 4 Portals -->
-    <div class="flex items-center gap-2">
-      <a href="portal.html?app=task" id="nav-task"
+    <!-- Quick Switcher Between All 5 Portals -->
+    <div class="flex items-center gap-1.5 shrink-0">
+      <a href="portal.html?app=task" id="nav-task" title="Faculty Task Desk"
          class="px-2.5 py-1.5 rounded-md text-xs font-semibold transition-colors bg-rose-900/50 hover:bg-white hover:text-[#780016]">
-        <i class="fa-solid fa-user-lock sm:mr-1"></i><span class="hidden md:inline">Faculty Task Desk</span>
+        <i class="fa-solid fa-user-lock lg:mr-1"></i><span class="hidden lg:inline">Task Desk</span>
       </a>
-      <a href="portal.html?app=ref" id="nav-ref"
+      <a href="portal.html?app=ref" id="nav-ref" title="Reference Number Generator"
          class="px-2.5 py-1.5 rounded-md text-xs font-semibold transition-colors bg-rose-900/50 hover:bg-white hover:text-[#780016]">
-        <i class="fa-solid fa-hashtag sm:mr-1"></i><span class="hidden md:inline">Reference Generator</span>
+        <i class="fa-solid fa-hashtag lg:mr-1"></i><span class="hidden lg:inline">Ref. Generator</span>
       </a>
-      <a href="portal.html?app=obp" id="nav-obp"
+      <a href="portal.html?app=obp" id="nav-obp" title="OBP Template"
          class="px-2.5 py-1.5 rounded-md text-xs font-semibold transition-colors bg-rose-900/50 hover:bg-white hover:text-[#780016]">
-        <i class="fa-solid fa-file-excel sm:mr-1"></i><span class="hidden md:inline">OBP Template</span>
+        <i class="fa-solid fa-file-excel lg:mr-1"></i><span class="hidden lg:inline">OBP Template</span>
       </a>
-      <a href="portal.html?app=oas" id="nav-oas"
+      <a href="portal.html?app=oas" id="nav-oas" title="Online Assessment System (OAS)"
          class="px-2.5 py-1.5 rounded-md text-xs font-semibold transition-colors bg-rose-900/50 hover:bg-white hover:text-[#780016]">
-        <i class="fa-solid fa-clipboard-check sm:mr-1"></i><span class="hidden lg:inline">Online Assessment (OAS)</span>
+        <i class="fa-solid fa-clipboard-check lg:mr-1"></i><span class="hidden lg:inline">OAS</span>
+      </a>
+      <a href="portal.html?app=timetable" id="nav-timetable" title="IIU Time Table Master"
+         class="px-2.5 py-1.5 rounded-md text-xs font-semibold transition-colors bg-rose-900/50 hover:bg-white hover:text-[#780016]">
+        <i class="fa-solid fa-calendar-days lg:mr-1"></i><span class="hidden lg:inline">Time Table Master</span>
       </a>
     </div>
   </header>
@@ -90,6 +94,10 @@
       oas: {
         title: 'Online Assessment System (OAS) — Indus International University',
         url: 'https://script.google.com/macros/s/AKfycbxa5ScH703kVFIJb9rlZVmWyUXzEuK-WZc0-zwUTB3Zy-K2hTjVKAnf9fAVuMGAyMVYKQ/exec'
+      },
+      timetable: {
+        title: 'IIU Time Table Master — Indus International University',
+        url: 'https://script.google.com/macros/s/AKfycbzaz-JDvfaKCD9KT_d-bCAHaVk0iAJJK_ZgsMfQUa0WkpBzKPc7I0Ceyjsj9Ygcii24/exec'
       }
     };
 
