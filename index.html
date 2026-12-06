@@ -14,7 +14,7 @@
       <div class="flex items-center space-x-4 text-center sm:text-left">
         <!-- Circular Full University Logo with Seamless Blended Edges -->
         <div class="w-20 h-20 sm:w-24 sm:h-24 rounded-full bg-[#530714] border-2 border-amber-200/75 shadow-lg ring-2 ring-rose-950/60 flex items-center justify-center p-2.5 overflow-hidden shrink-0">
-          <img src="logo-new.jpg" 
+          <img src="logo-new.png" 
                alt="Indus International University Logo" 
                class="w-full h-full object-contain rounded-lg"
                style="-webkit-mask-image: radial-gradient(ellipse 92% 88% at center, black 72%, transparent 100%); mask-image: radial-gradient(ellipse 92% 88% at center, black 72%, transparent 100%);">
@@ -111,7 +111,7 @@
   <!-- Main Content Container -->
   <main class="max-w-6xl mx-auto px-4 py-6 flex-grow w-full">
     
-    <!-- Filter & Search Controls (2-Column Layout without Department) -->
+    <!-- Filter & Search Controls -->
     <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-4 mb-6">
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
         <div>
@@ -194,7 +194,6 @@
             date: cells[0] ? cells[0].f || cells[0].v : 'N/A',
             title: cells[1] ? cells[1].v : 'Untitled Notice',
             category: cells[2] ? cells[2].v : 'Administrative/Misc',
-            // cells[3] (Department) kept intact in Sheet mapping so Audience & Link stay aligned
             audience: cells[4] ? cells[4].v : 'All',
             link: cells[5] ? cells[5].v : '#',
             status: cells[6] ? cells[6].v : 'Active'
